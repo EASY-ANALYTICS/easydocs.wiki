@@ -20,17 +20,15 @@ O Easy é um aplicativo de pagamentos que visa simplificar a forma como você re
 
 Para que possamos iniciar a implementação do projeto Easy.Mobile de forma eficiente, precisamos nos preparar previamente com alguns pontos importantes. 
 
-Abaixo, detalhamos o que necessitamos:
+Abaixo, detalhamos o necessário:
 
-* Ativação do Ambiente de Teste:
-
-Configurar o RESTFUL ADVPL padrão do Protheus; 
+**Configurar o RESTFUL ADVPL padrão do Protheus;** 
 Doc de como configurar RESTFUL ADVPL Protheus: [Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292)
 
-Licenciamento TOTVS I - REST WebServices Ativo; 
+**Licenciamento TOTVS I - REST WebServices Ativo; **
 Certificar que o Licenciamento esteja ativo;
 
-Aplicar Patch do conector EASY MOBILE referente sua versão do Protheus;
+**Aplicar Patch do EASY MOBILE referente sua versão do Protheus;**
 [Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
 Doc de aplicar Patch Protheus: [Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS)
 
