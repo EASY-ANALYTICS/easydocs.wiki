@@ -23,14 +23,12 @@ Para que possamos iniciar a implementação do projeto Easy.Mobile de forma efic
 Abaixo, detalhamos o necessário:
 
 **Configurar o RESTFUL ADVPL padrão do Protheus;** 
-(_Doc de como configurar RESTFUL ADVPL Protheus: [Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292)_)
+([Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292)_)
 
-**Licenciamento TOTVS I - REST WebServices Ativo; **
-Certificar que o Licenciamento esteja ativo;
+**Licenciamento TOTVS I - REST WebServices Ativo: ** Certificar que o Licenciamento esteja ativo;
 
 **Aplicar Patch do EASY MOBILE referente sua versão do Protheus;**
-[Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
-Doc de aplicar Patch Protheus: [Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS)
+[Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS)
 
 Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;
 É necessário criar a Regra no firewall para acesso externo do Easy Mobile a aplicação Protheus.
@@ -46,6 +44,7 @@ Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgi
 ***
 
 **Links de Download:**
+- [Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
 
 - [Download para Android](#)
 
