@@ -22,15 +22,15 @@ Para que possamos iniciar a implementação do projeto Easy.Mobile de forma efic
 
 Abaixo, detalhamos o necessário:
 
-**Configurar o RESTFUL ADVPL padrão do Protheus;** 
+* **Configurar o RESTFUL ADVPL padrão do Protheus;** 
 _([Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292))_
 
-**Licenciamento TOTVS I - REST WebServices Ativo:** Certificar que o Licenciamento esteja ativo;
+* **Licenciamento TOTVS I - REST WebServices Ativo:** Certificar que o Licenciamento esteja ativo;
 
-**Aplicar Patch do EASY MOBILE referente sua versão do Protheus;**
+* **Aplicar Patch do EASY MOBILE referente sua versão do Protheus;**
 _([Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS))_
 
-**Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;**
+* **Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;**
 
 **Observações:**
 
