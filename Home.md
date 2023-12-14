@@ -1,17 +1,5 @@
 # Documentação do Easy.Mobile
 
-## Sumário
-
-1. [Introdução](#introdução)
-2. [Instalação](#instalação)
-3. [Cadastro](#cadastro)
-4. [Login](#login)
-5. [Envio de Pagamentos](#envio-de-pagamentos)
-6. [Recebimento de Pagamentos](#recebimento-de-pagamentos)
-7. [Histórico de Transações](#histórico-de-transações)
-8. [Configurações da Conta](#configurações-da-conta)
-9. [Suporte](#suporte)
-
 ## 1. Introdução
 
 O Easy é um aplicativo de pagamentos que visa simplificar a forma como você realiza transações financeiras. Com uma interface intuitiva e recursos poderosos, o Easy proporciona uma experiência de usuário superior.
