@@ -22,7 +22,7 @@ Para que possamos iniciar a implementação do projeto Easy.Mobile de forma efic
 
 Abaixo, detalhamos o que necessitamos:
 
-Ativação do Ambiente de Teste:
+* Ativação do Ambiente de Teste:
 
 Configurar o RESTFUL ADVPL padrão do Protheus; 
 Doc de como configurar RESTFUL ADVPL Protheus: [Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292)
@@ -44,6 +44,8 @@ Após a conclusão dessa etapa de pré-configuração, faremos uma verificação
 Ressaltamos que, após a verificação dos acessos, nosso prazo estimado para a realização da reunião de Kickoff é de 15 dias úteis.
 
 Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgir ao longo do processo. Contem sempre com este canal de comunicação aberto.
+
+***
 
 **Links de Download:**
 
