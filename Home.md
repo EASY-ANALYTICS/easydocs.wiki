@@ -18,10 +18,35 @@ O Easy é um aplicativo de pagamentos que visa simplificar a forma como você re
 
 ## 2. Instalação
 
-Para começar a utilizar o Easy, basta baixar o aplicativo na loja de aplicativos do seu dispositivo. O Easy está disponível para iOS e Android.
+Para que possamos iniciar a implementação do projeto Easy.Mobile de forma eficiente, precisamos nos preparar previamente com alguns pontos importantes. 
+
+Abaixo, detalhamos o que necessitamos:
+
+Ativação do Ambiente de Teste:
+
+Configurar o RESTFUL ADVPL padrão do Protheus; 
+Doc de como configurar RESTFUL ADVPL Protheus: [Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292)
+
+Licenciamento TOTVS I - REST WebServices Ativo; 
+Certificar que o Licenciamento esteja ativo;
+
+Aplicar Patch do conector EASY MOBILE referente sua versão do Protheus;
+[Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
+Doc de aplicar Patch Protheus: [Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS)
+
+Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;
+É necessário criar a Regra no firewall para acesso externo do Easy Mobile a aplicação Protheus.
+Para ambientes que necessitam de Check-out ativo;
+NFC-e configurado para transmissão de cupom fiscal;
+
+Após a conclusão dessa etapa de pré-configuração, faremos uma verificação de acesso e, assim que estiver funcional e concluída, iniciaremos o planejamento detalhado do projeto. Agendaremos também uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
+
+Ressaltamos que, após a verificação dos acessos, nosso prazo estimado para a realização da reunião de Kickoff é de 15 dias úteis.
+
+Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgir ao longo do processo. Contem sempre com este canal de comunicação aberto.
 
 **Links de Download:**
-- [Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
+
 - [Download para Android](#)
 
 ## 3. Cadastro
