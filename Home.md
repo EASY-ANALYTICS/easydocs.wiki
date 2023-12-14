@@ -33,6 +33,7 @@ _([Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeaten
 **Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;**
 
 **Observações:**
+
 É necessário criar a Regra no firewall para acesso externo do Easy Mobile a aplicação Protheus.
 Para ambientes que necessitam de Check-out ativo;
 NFC-e configurado para transmissão de cupom fiscal;
