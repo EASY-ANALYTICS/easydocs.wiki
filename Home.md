@@ -1,4 +1,4 @@
-# Documentação do Easy: Seu App de Pagamentos Simples e Eficiente
+# Documentação do Easy.Mobile
 
 ## Sumário
 
@@ -21,7 +21,7 @@ O Easy é um aplicativo de pagamentos que visa simplificar a forma como você re
 Para começar a utilizar o Easy, basta baixar o aplicativo na loja de aplicativos do seu dispositivo. O Easy está disponível para iOS e Android.
 
 **Links de Download:**
-- [Download para iOS](#)
+- [Download Patch Easy.Mobile](https://drive.google.com/drive/folders/1nc_mD5W9HS48Qdysk5Jaokt7RG4uXjzu?usp=drive_link)
 - [Download para Android](#)
 
 ## 3. Cadastro
