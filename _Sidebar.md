@@ -1,1 +1,1 @@
-* [Home]
+* [Home] (https://github.com/EASY-ANALYTICS/easydocs/wiki)
