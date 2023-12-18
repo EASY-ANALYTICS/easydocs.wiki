@@ -17,20 +17,20 @@ Para iniciar a implementação do projeto Easy.Mobile de forma eficiente precisa
 Abaixo, detalhamos o necessário:
 
 * **Configurar o RESTFUL ADVPL padrão do Protheus;** 
-_([Clique Aqui para acessar a Documentação Padrão TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292))_
+_([Clique Aqui para acessar a Documentação TOTVS](https://tdn.totvs.com/pages/releaseview.action?pageId=519719292))_
 
 * **Licenciamento TOTVS I - REST WebServices Ativo:** Certificar que o Licenciamento esteja ativo;
 
 * **Aplicar Patch do EASY MOBILE referente sua versão do Protheus;**
-_([Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS))_
+_([Clique aqui para acesso a Documentação TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016558212-MP-ADVPL-Aplica%C3%A7%C3%A3o-de-Patch-TDS))_
 
 * **Liberação TCP/IP do RESTFUL para acesso do EASY MOBILE;**
 
 **Observações:**
 
-É necessário criar a Regra no firewall para acesso externo do Easy Mobile a aplicação Protheus.
-Para ambientes que necessitam de Check-out ativo;
-NFC-e configurado para transmissão de cupom fiscal;
+* É necessário criar a Regra no firewall para acesso externo do Easy Mobile a aplicação Protheus.
+* Para ambientes que necessitam de Check-out ativo o NFC-e deverá estar configurado para transmissão de cupom fiscal;
+* REST ADVPL deverá ser configurado corretamente a chave INSTANCES ([Clique aqui para acesso a Documentação TOTVS](https://tdn.totvs.com/display/tec/Instances))
 
 Após a conclusão dessa etapa de pré-configuração, a equipe irá iniciar uma verificação de acesso e, assim que estiver funcional e concluída, será iniciado o planejamento detalhado do projeto. Será agendado uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
 
