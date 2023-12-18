@@ -13,3 +13,6 @@ Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mo
 2. Criar uma nova tarefa no Schedule chamado a rotina EMT_JFVDA;
 
 > _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal._
+
+
+`Maickon Queiroz`
