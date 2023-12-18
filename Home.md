@@ -8,6 +8,8 @@ Com a tecnologia avançada do Easy.Mobile, você pode acessar a plataforma de ve
 
 Nosso aplicativo também está integrado às máquinas de cartão SMART P.O.S., permitindo que você tenha todos esses recursos em um único equipamento. Isso cria um ambiente All-in-One, onde as operações de cartão, impressão, integração com ERP e processamento de vendas acontecem de forma unificada em um dispositivo prático e eficiente.
 
+Explore todos os detalhes do aplicativo Easy.Mobile em uma apresentação personalizada. Agende agora sua sessão através do seu gerente de contas ESN TOTVS e prepare-se para uma experiência incrível de descoberta e potencialização de suas operações de vendas!
+
 ## 2. Instalação
 
 Para que possamos iniciar a implementação do projeto Easy.Mobile de forma eficiente, precisamos nos preparar previamente com alguns pontos importantes. 
