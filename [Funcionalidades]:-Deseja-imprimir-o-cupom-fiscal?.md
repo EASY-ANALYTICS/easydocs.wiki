@@ -9,6 +9,7 @@ Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mo
 
 **Processo de implementação:**
 
+1. Atualizar o Easy.Mobile com pacote (Patch) na versão **20231218** ou mais atualizado.
+2. Criar uma nova tarefa no Schedule chamado a rotina EMT_JFVDA;
 
-Observações:
-_Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento._
+> _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal._
