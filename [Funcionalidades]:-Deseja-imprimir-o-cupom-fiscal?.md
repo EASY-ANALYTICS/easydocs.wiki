@@ -1,4 +1,4 @@
-### **Introdução:**
+**Introdução:**
 
 Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mobile oferece a opção de perguntar: 'Deseja imprimir o Cupom Fiscal?' Se confirmado, o sistema envia os dados para o ERP e aguarda o retorno para garantir o processamento bem-sucedido da impressão do Cupom Fiscal, seguindo um processo padrão. Se a opção 'Não (Cancelar)' for selecionada, o sistema encaminhará imediatamente as informações para o ERP, sem esperar mais pelo processo de impressão.
 
@@ -11,4 +11,4 @@ Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mo
 
 
 Observações:
-Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento.
+_Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento._
