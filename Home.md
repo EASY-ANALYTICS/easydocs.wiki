@@ -28,11 +28,9 @@ _([Clique aqui para acesso a Documentação Padrão TOTVS](https://centraldeaten
 Para ambientes que necessitam de Check-out ativo;
 NFC-e configurado para transmissão de cupom fiscal;
 
-Após a conclusão dessa etapa de pré-configuração, faremos uma verificação de acesso e, assim que estiver funcional e concluída, iniciaremos o planejamento detalhado do projeto. Agendaremos também uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
+Após a conclusão dessa etapa de pré-configuração, a equipe irá iniciar uma verificação de acesso e, assim que estiver funcional e concluída, será iniciado o planejamento detalhado do projeto. Será agendado uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
 
-Ressaltamos que, após a verificação dos acessos, nosso prazo estimado para a realização da reunião de Kickoff é de 15 dias úteis.
-
-Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgir ao longo do processo. Contem sempre com este canal de comunicação aberto.
+Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgir ao longo do processo. 
 
 ***
 
