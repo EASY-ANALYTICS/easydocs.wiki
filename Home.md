@@ -1,5 +1,3 @@
-# Documentação do Easy.Mobile
-
 ## 1. Introdução
 
 O Easy.Mobile é uma aplicação integrada ao ERP PROTHEUS, desenvolvida para simplificar e aprimorar suas operações de venda. Com uma interface intuitiva e recursos poderosos, o Easy.Mobile proporciona uma experiência de usuário excepcional, redefinindo o modo como você realiza operações de venda. Agora, você pode atender seus clientes de qualquer lugar, desfrutando de uma operação de venda mais eficiente, que inclui serviços de emissão de cupom fiscal (NFC-e) e nota fiscal eletrônica.
