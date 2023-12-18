@@ -2,7 +2,9 @@
 
 ## 1. Introdução
 
-O Easy é um aplicativo de pagamentos que visa simplificar a forma como você realiza transações financeiras. Com uma interface intuitiva e recursos poderosos, o Easy proporciona uma experiência de usuário superior.
+O Easy.Mobile é uma aplicação integrada ao ERP PROTHEUS, desenvolvida para simplificar e aprimorar suas operações de venda. Com uma interface intuitiva e recursos poderosos, o Easy.Mobile proporciona uma experiência de usuário excepcional, redefinindo o modo como você realiza operações de venda. Agora, você pode atender seus clientes de qualquer lugar, desfrutando de uma operação de venda mais eficiente, que inclui serviços de emissão de cupom fiscal (NFC-e) e nota fiscal eletrônica.
+
+Nosso aplicativo também está integrado às máquinas de cartão SMART P.O.S., permitindo que você tenha todos esses recursos em um único equipamento. Isso cria um ambiente All-in-One, onde as operações de cartão, impressão, integração com ERP e processamento de vendas acontecem de forma unificada em um dispositivo prático e eficiente.
 
 ## 2. Instalação
 
