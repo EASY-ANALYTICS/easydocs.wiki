@@ -12,7 +12,7 @@ Explore todos os detalhes do aplicativo Easy.Mobile em uma apresentação person
 
 ## 2. Instalação
 
-Para que possamos iniciar a implementação do projeto Easy.Mobile de forma eficiente, precisamos nos preparar previamente com alguns pontos importantes. 
+Para iniciar a implementação do projeto Easy.Mobile de forma eficiente precisamos nos preparar previamente com alguns pontos importantes.
 
 Abaixo, detalhamos o necessário:
 
