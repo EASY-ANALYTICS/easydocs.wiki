@@ -93,7 +93,9 @@ Personalize sua experiência no Easy nas configurações da conta:
 
 Para obter suporte adicional, entre em contato conosco:
 
-- E-mail: [suporte@easy.com](mailto:suporte@easy.com)
-- Telefone: (XX) XXXX-XXXX
+- Disponível apenas para clientes TOTVS;
+- Abertura de chamado deverá ser feita diretamente pelo Portal do Cliente TOTVS;
 
-Estamos comprometidos em fornecer a melhor experiência possível no Easy. Obrigado por escolher o Easy como seu aplicativo de pagamentos preferido!
+Estamos comprometidos em fornecer a melhor experiência possível no Easy.Mobile. 
+
+Obrigado por escolher o Easy.Mobile como seu aplicativo de vendas preferido!
