@@ -21,7 +21,7 @@ _([Clique aqui para acesso a Documentação TOTVS](https://centraldeatendimento.
 * Para ambientes que necessitam de Check-out ativo o NFC-e deverá estar configurado para transmissão de cupom fiscal;
 * REST ADVPL deverá ser configurado corretamente a chave INSTANCES ([Clique aqui para acesso a Documentação TOTVS](https://tdn.totvs.com/display/tec/Instances))
 
-Após a conclusão dessa etapa de pré-configuração, a equipe irá iniciar uma verificação de acesso e, assim que estiver funcional e concluída, será iniciado o planejamento detalhado do projeto. Será agendado uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
+Após a conclusão dessa etapa de pré-configuração, a equipe do projeto irá iniciar uma verificação de acesso e, assim que estiver funcional e concluída, será iniciado o planejamento. Será agendado uma reunião de kick-off, na qual teremos a oportunidade de apresentar a visão geral e os componentes do projeto.
 
 Permanecemos à disposição para esclarecer quaisquer dúvidas que possam surgir ao longo do processo. 
 
