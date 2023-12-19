@@ -5,14 +5,15 @@ Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mo
 **Benefícios:**
 
 * Sem a obrigatoriedade do cupom fiscal, o sistema estará pronto para uma nova venda;
-* Agiliza o processamento da operação se o cliente optar por não imprimir o cupom."
+* Agiliza o processamento da operação caso optar por não imprimir o cupom."
 
 **Processo de implementação:**
 
-1. Atualizar o Easy.Mobile com pacote (Patch) na versão **20231218** ou mais atualizado.
+1. Atualizar o Easy.Mobile com pacote (Patch) na versão **20231201** ou superior.
 2. Criar uma nova tarefa no Schedule chamado a rotina EMT_JFVDA;
+(`A tarefa poderá ser criada com a recorrência "sempre ativa" assim garantirá sempre a execução.`)
 
 > _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal._
 
+**Utilização do Recurso:**
 
-`Maickon Queiroz`
