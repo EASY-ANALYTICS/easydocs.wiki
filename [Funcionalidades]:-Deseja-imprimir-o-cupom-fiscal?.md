@@ -6,8 +6,10 @@ Recurso disponível para acelerar o processamento da venda, se confirmado, o sis
 
 **Benefícios:**
 
-* Sem a obrigatoriedade do cupom fiscal, o sistema estará pronto para uma nova venda;
-* Agiliza o processamento da operação caso optar por não imprimir o cupom."
+* O sistema Easy.Mobile estará rapidamente pronto para uma nova venda;
+* Agiliza o processamento da operação caso optar por não imprimir o cupom;
+
+> Ainda será possível realizar a impressão do cupom fiscal, basta selecionar a rotina "Reimpressão de Cupom" no menu do equipamento Smart;
 
 **Processo de implementação:**
 
