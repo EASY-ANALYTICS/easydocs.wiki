@@ -17,4 +17,6 @@ Se na sua operação há a necessidade de emitir Cupom Fiscal (NFC-e), o Easy.Mo
 
 **Utilização do Recurso:**
 
-https://github.com/EASY-ANALYTICS/easydocs/blob/a96da07d3e84ef3226b7e6a654f4170397b8373f/pergunta_imprime_cupom_fiscal.mov
+Quando acessar a parte da pagamentos e estiver concluído o sistema irá apresentar uma pergunta na tela "Deseja imprimir o cupom fiscal", caso informe "cancelar" será processado a venda imediatamente liberando o ponto de venda para outra operação.
+
+https://github.com/EASY-ANALYTICS/easydocs/assets/20743337/a3d6c762-4004-412d-afa2-512e7a5385ef
