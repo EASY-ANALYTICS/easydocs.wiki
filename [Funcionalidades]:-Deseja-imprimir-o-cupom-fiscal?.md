@@ -2,7 +2,7 @@
 
 O Easy.Mobile oferece a opção do sistema perguntar: **Deseja imprimir o Cupom Fiscal?**
 
-Recurso disponível para acelerar o processamento da venda, se confirmado, o sistema envia os dados para o ERP e aguarda o retorno para garantir o processamento bem-sucedido da impressão do Cupom Fiscal, seguindo um processo padrão. Se a opção 'Não (Cancelar)' for selecionada, o sistema encaminhará imediatamente as informações para o ERP, sem esperar mais pelo processo de impressão.
+Recurso disponível para acelerar o processamento da venda, se confirmado, o sistema envia os dados para o ERP e aguardará o retorno para garantir o processamento bem-sucedido da impressão do Cupom Fiscal, se a opção 'Não (Cancelar)' for selecionada, o sistema entenderá que não deverá aguardar o processamento do cupom fiscal e encaminhará imediatamente as informações para o ERP, sem esperar pelo processamento da venda, transmissão do cupom fiscal junto ao SEFAZ liberando a operação para executar nova venda.
 
 **Benefícios:**
 
