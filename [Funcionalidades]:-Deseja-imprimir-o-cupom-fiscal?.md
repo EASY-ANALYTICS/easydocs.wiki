@@ -17,13 +17,12 @@ Recurso disponível para acelerar o processamento da venda, se confirmado, o sis
 2. Criar uma nova tarefa no Schedule chamado a rotina EMT_JFVDA;
 (`A tarefa poderá ser criada com a recorrência "sempre ativa" assim garantirá sempre a execução.`)
 
-> _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal. Caso não exista deverá ser criado no ambiente Protheus.
+> _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal. Caso não exista deverá ser criado no ambiente Protheus._
 
-Nome do Parametro: EM_FVDABT
-Tipo: Lógico
-Conteúdo: .T. (Default .F.)
-Descrição: Informa se grava os dados de documentos dentro da transação;
-_
+> _Nome do Parametro: EM_FVDABT_
+> _Tipo: Lógico_
+> _Conteúdo: .T. (Default .F.)_
+> _Descrição: Informa se grava os dados de documentos dentro da transação;_
 
 **Utilização do Recurso:**
 
