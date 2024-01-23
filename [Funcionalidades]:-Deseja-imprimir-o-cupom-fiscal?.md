@@ -24,3 +24,5 @@ Recurso disponível para acelerar o processamento da venda, se confirmado, o sis
 Quando acessar a parte da pagamentos e estiver concluído o sistema irá apresentar uma pergunta na tela "Deseja imprimir o cupom fiscal", caso informe "cancelar" será processado a venda imediatamente liberando o ponto de venda para outra operação.
 
 https://github.com/EASY-ANALYTICS/easydocs/assets/20743337/a3d6c762-4004-412d-afa2-512e7a5385ef
+
+Observação: Para que a mensagem seja apresentada, depois de executado o procedimento deverá ser iniciado um chamado via portal do cliente TOTVS solicitando a ativação da pergunta "deseja imprimir o cupom fiscal?", caso contrário a mensagem não será apresentada.
