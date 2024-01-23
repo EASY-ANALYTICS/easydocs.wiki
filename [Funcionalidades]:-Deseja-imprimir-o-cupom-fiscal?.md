@@ -19,10 +19,10 @@ Recurso disponível para acelerar o processamento da venda, se confirmado, o sis
 
 > _Caso não deseje imprimir o cupom fiscal o sistema sempre irá considerar o parâmetro (EM_FVDABT - Informa se grava os dados de documentos dentro da transação), como verdadeiro gravando as informações de documento fiscal. Caso não exista deverá ser criado no ambiente Protheus._
 
-> _Nome do Parametro: EM_FVDABT_
-> _Tipo: Lógico_
-> _Conteúdo: .T. (Default .F.)_
-> _Descrição: Informa se grava os dados de documentos dentro da transação;_
+> _Nome do Parametro: EM_FVDABT_<br>
+> _Tipo: Lógico_<br>
+> _Conteúdo: .T. (Default .F.)_<br>
+> _Descrição: Informa se grava os dados de documentos dentro da transação;_<br>
 
 **Utilização do Recurso:**
 
