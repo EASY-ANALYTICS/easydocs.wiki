@@ -33,13 +33,13 @@ D) Após a desinstalação ser concluída, uma mensagem informando sobre a concl
 
 ***
 **Importante:** 
-> Não inicie a instalação imediatamente após a desinstalação. É necessário reiniciar a Smartpos para garantir uma instalação correta da nova versão.
+> Não inicie a instalação imediatamente após a desinstalação. É necessário reiniciar a Smartpos para garantir a atualização do software da REDE e uma instalação correta da nova versão do Aplicativo da Easy.Mobile.
 ***
 
 E) Reinicie a Smartpos L400 e, em seguida, abra o Rede Store novamente. Pesquise pelo aplicativo Easy.Mobile e proceda com a instalação da versão 1.3.
 
 ![image](https://github.com/EASY-ANALYTICS/easydocs/assets/20743337/2bae8459-af50-45e5-8fab-ebb97b57a037)
 
-Após seguir esses procedimentos, você poderá acessar o Easy.Mobile e utilizar normalmente.
+Após seguir esses procedimentos o equipamento e aplicativo estarão atualizados, poderá acessar o Easy.Mobile e utilizar normalmente.
 
 
