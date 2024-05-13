@@ -40,6 +40,6 @@ E) Reinicie a Smartpos L400 e, em seguida, abra o Rede Store novamente. Pesquise
 
 ![image](https://github.com/EASY-ANALYTICS/easydocs/assets/20743337/2bae8459-af50-45e5-8fab-ebb97b57a037)
 
-Após seguir esses procedimentos o equipamento e aplicativo estarão atualizados, poderá acessar o Easy.Mobile e utilizar normalmente.
+Após seguir esses procedimentos o equipamento REDE e o aplicativo estarão atualizados, poderá acessar o Easy.Mobile e utilizar normalmente.
 
 
