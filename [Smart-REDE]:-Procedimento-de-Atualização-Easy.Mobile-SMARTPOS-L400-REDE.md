@@ -7,6 +7,10 @@
 
 **Procedimento:**
 
+* Atualizar o Aplicativo da Easy.Mobile para versão 1.3;
+* Atualizar o equipamento Rede;
+
+
 1. A) Acesse o Rede Store e busque pelo aplicativo da Easy.Mobile conforme imagem abaixo.
 
 **Acessando o RedeStore**
