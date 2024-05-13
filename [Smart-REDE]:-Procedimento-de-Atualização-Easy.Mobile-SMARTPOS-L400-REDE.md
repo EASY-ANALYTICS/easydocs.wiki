@@ -1,7 +1,7 @@
 ### **Passo a passo para a instalação da nova versão 1.3 do aplicativo Easy.Mobile:**
 ***
 **Observação:**
-> Esse procedimento somente deverá ser executado caso o aplicativo da Easy.Mobile já tenha sido instalado no equipamento da REDE, caso o  aplicativo tenha sido instalado, seguir com a instalação normalmente pela RedeStore.
+> Esse procedimento somente deverá ser executado caso o aplicativo da Easy.Mobile já tenha sido instalado no seu equipamento da REDE, caso o  aplicativo não tenha sido instalado, seguir a instalação normalmente pela RedeStore.
 
 ***
 
